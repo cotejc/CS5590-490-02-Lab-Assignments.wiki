@@ -5,6 +5,7 @@ This is the wiki page for assignment 2.  In this assignment, we were suppose to 
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%201screenshot.png]]
 
 In the second part of assignment #2, we were to build a mock up online resume page.  We were to use flex box to have a horizontal and vertical bar.  This was to demonstrate how the flex box works as well as as to gain experience using different elements within CSS and bootstrap.  The following screenshots are of the instructions for assignment #2.
+
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%202screenshot%201.png]]
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%202screenshot%202.png]]
 
@@ -13,7 +14,7 @@ In this part we were to create a mock up page similar to the one presented to us
 
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/CSS%20screenshot1.png]]
 
-Below is screenshot number 2:
+Below is screenshot number 2 which shows elements of RWD in a smaller scale window:
 
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/CSS%20screenshot%202.png]]
 
