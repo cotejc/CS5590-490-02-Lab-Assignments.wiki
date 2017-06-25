@@ -1,1 +1,1 @@
-This is a wiki page for the index.html file. 
+This is a wiki page for all the assignments for CS5590-490-02 Web and cloud development applications.
