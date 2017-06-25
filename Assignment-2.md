@@ -1,3 +1,7 @@
+[[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%201screenshot.png]]
+[[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%202screenshot%201.png]]
+[[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%202screenshot%202.png]]
+
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/CSS%20screenshot1.png]]
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/CSS%20screenshot%202.png]]
 
