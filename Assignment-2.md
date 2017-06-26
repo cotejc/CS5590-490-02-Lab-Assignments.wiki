@@ -1,6 +1,7 @@
 # Assignment #2
 ## Instructions
-This is the wiki page for assignment 2.  In this assignment, we were suppose to create an HTML page use CSS and bootstrap that mimic a mock up page that was created.  We then were to use just CSS to create the page and also boot strap to create the same page.  The results should be the same for both pages as it is essentially the same just using a different method.  Below is the screenshot of Part A of assignment #2.
+This is the wiki page for assignment 2.  In this assignment, we were suppose to create an HTML page use CSS and bootstrap that mimic a mock up page that was created.  We then were to use just CSS to create the page and also boot strap to create the same page.  The results should be the same for both pages as it is essentially the same just using a different method.  Below is the screenshot of Part A of assignment #2. The following link is also the repository link attached to this wiki assignment #2 page.
+https://github.com/cotejc/CS5590-490-02-Lab-Assignments/tree/master/lab2
 
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/lab2/images/assignment%201screenshot.png]]
 
