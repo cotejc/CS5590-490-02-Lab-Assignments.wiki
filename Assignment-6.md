@@ -28,8 +28,11 @@ This is the part of the admin page that is the main display
 This is the part of the admin page that is the edit display
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/Lab%206/Documentation/Admin%20portal%20edit%20screenshot%204.png]]
 
-This is the mongo db page
+This is the mongo db page.
 
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/Lab%206/Documentation/mondodb%20screenshot.png]]
 
+This is to call the json in the mongo db.
+
+[[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/Lab%206/Documentation/mongodb%20screenshot%202.png
 
