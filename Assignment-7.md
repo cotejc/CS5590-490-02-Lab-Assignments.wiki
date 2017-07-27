@@ -8,6 +8,6 @@ https://github.com/cotejc/CS5590-490-02-Lab-Assignments/tree/master/Lab7
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/Lab7/documentation/instruction%20screenshot.png]]
 
 #Results
-In this lab I was unable to get the twitter API to properly work, I was having the same issues as in the previous labs.  Below is a screenshot of the bubbles.
+In this lab I was unable to get the twitter API to properly work, I was having the same issues as in the previous labs.  Below is a screenshot of the bubbles:
 
 [[https://github.com/cotejc/CS5590-490-02-Lab-Assignments/blob/master/Lab7/documentation/bubbles.png]]
